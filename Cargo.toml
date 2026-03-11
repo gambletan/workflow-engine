@@ -1,0 +1,3 @@
+[workspace]
+members = ["workflow-core"]
+resolver = "2"
